@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: bienvenue dans forum le violon
+{% endblock %}
+{% block content %}
+<h1># forum-le-violon</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : lutherie et archeterie, debutant confirmé expert, technique instrumentale, musique et artiste, média, concours, recrutement, stage, coup de coeur, violonistes célèbres
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_mainforum"> add one mainforum</a><a href="/add_one_forum"> add one forum</a><a href="/add_one_topic"> add one topic</a><a href="/add_one_message"> add one message</a>
